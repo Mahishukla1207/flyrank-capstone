@@ -24,3 +24,9 @@ git clone <repository-url>
 cd frontend-capstone
 npm install
 ```
+
+## Run
+
+```bash
+npm start
+```
