@@ -11,3 +11,10 @@
 
 ## Formatting
 - Keep code consistently formatted.
+
+# Claude Rules
+
+- Always use controlled React inputs.
+- Validate user input before submission.
+- Use meaningful component names.
+- Prefer functional components.
